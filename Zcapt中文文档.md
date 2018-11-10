@@ -1,1 +1,1 @@
-Welcome to the wiki-Chinese wiki!
+我们会提供最详细的文档
